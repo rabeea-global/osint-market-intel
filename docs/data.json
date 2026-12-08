@@ -1,29 +1,28 @@
 {
-  "generated_utc": "2026-12-07T16:34:19Z",
+  "generated_utc": "2026-12-08T16:09:00Z",
   "assets": [
     {
       "name": "Copper",
       "ticker": "HG=F",
       "ok": true,
       "error": null,
-      "close": 5.5635,
-      "rsi": 37.36,
-      "macd": -0.21347,
-      "macd_signal": -0.23239,
-      "macd_hist": 0.01892,
-      "tech_score": 0.24,
-      "macd_component": 0.733,
-      "rsi_component": -0.253,
-      "verdict": "HOLD",
-      "verdict_ar": "انتظار",
-      "state": "NEUTRAL",
-      "state_ar": "محايد — لا أفضلية واضحة",
-      "strength": 24,
-      "rationale": "MACD > signal; RSI 37.36; OSINT intel ▲ (watch)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 37.36؛ OSINT: ضغط صعودي (مراقبة)",
+      "close": 5.5775,
+      "rsi": 40.06,
+      "macd": -0.20665,
+      "macd_signal": -0.22845,
+      "macd_hist": 0.0218,
+      "tech_score": 0.318,
+      "macd_component": 0.834,
+      "rsi_component": -0.199,
+      "verdict": "BUY",
+      "verdict_ar": "شراء",
+      "state": "BUY",
+      "state_ar": "شراء",
+      "strength": 47,
+      "rationale": "MACD > signal; RSI 40.06; OSINT intel ▲ aligns (+15 conviction)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 40.06؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
       "series": {
         "dates": [
-          "2026-09-14",
           "2026-09-15",
           "2026-09-16",
           "2026-09-17",
@@ -82,10 +81,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "close": [
-          6.33,
           6.3685,
           6.4315,
           6.5865,
@@ -144,10 +143,10 @@
           5.589,
           5.618,
           5.578,
-          5.5635
+          5.469,
+          5.5775
         ],
         "macd": [
-          0.00389,
           -0.01021,
           -0.01613,
           -0.00821,
@@ -206,10 +205,10 @@
           -0.25534,
           -0.23811,
           -0.22508,
-          -0.21347
+          -0.22101,
+          -0.20665
         ],
         "signal": [
-          0.03278,
           0.02418,
           0.01612,
           0.01125,
@@ -268,10 +267,10 @@
           -0.24064,
           -0.24013,
           -0.23712,
-          -0.23239
+          -0.2339,
+          -0.22845
         ],
         "rsi": [
-          39.61,
           41.84,
           45.4,
           53.01,
@@ -330,34 +329,34 @@
           37.69,
           39.05,
           37.82,
-          37.36
+          34.63,
+          40.06
         ]
       },
-      "intel_pressure": 4.0
+      "intel_pressure": 10.0
     },
     {
       "name": "Natural Gas",
       "ticker": "NG=F",
       "ok": true,
       "error": null,
-      "close": 3.503,
-      "rsi": 57.5,
-      "macd": 0.13509,
-      "macd_signal": 0.11569,
-      "macd_hist": 0.0194,
-      "tech_score": 0.422,
-      "macd_component": 0.694,
-      "rsi_component": 0.15,
+      "close": 3.603,
+      "rsi": 60.14,
+      "macd": 0.13633,
+      "macd_signal": 0.11948,
+      "macd_hist": 0.01684,
+      "tech_score": 0.402,
+      "macd_component": 0.602,
+      "rsi_component": 0.203,
       "verdict": "BUY",
       "verdict_ar": "شراء",
       "state": "BUY",
       "state_ar": "شراء",
-      "strength": 57,
-      "rationale": "MACD > signal; RSI 57.5; OSINT intel ▲ aligns (+15 conviction)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 57.5؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
+      "strength": 55,
+      "rationale": "MACD > signal; RSI 60.14; OSINT intel ▲ aligns (+15 conviction)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 60.14؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
       "series": {
         "dates": [
-          "2026-09-14",
           "2026-09-15",
           "2026-09-16",
           "2026-09-17",
@@ -416,10 +415,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "close": [
-          2.896,
           2.919,
           2.891,
           2.901,
@@ -478,10 +477,10 @@
           3.552,
           3.659,
           3.584,
-          3.503
+          3.477,
+          3.603
         ],
         "macd": [
-          0.01363,
           0.01655,
           0.01641,
           0.01691,
@@ -540,10 +539,10 @@
           0.12,
           0.13525,
           0.13967,
-          0.13509
+          0.13301,
+          0.13633
         ],
         "signal": [
-          0.01181,
           0.01276,
           0.01349,
           0.01417,
@@ -602,10 +601,10 @@
           0.09573,
           0.10363,
           0.11084,
-          0.11569
+          0.11527,
+          0.11948
         ],
         "rsi": [
-          53.2,
           54.91,
           52.4,
           53.22,
@@ -664,36 +663,109 @@
           61.4,
           64.12,
           60.88,
-          57.5
+          56.5,
+          60.14
         ]
       },
-      "intel_pressure": 4.0
+      "intel_pressure": 10.0
     }
   ],
   "osint": {
-    "alert_count": 4,
-    "supply_pressure": 4,
+    "alert_count": 10,
+    "supply_pressure": 10,
     "ai_enabled": false,
     "ai_pressure": {},
     "alerts": [
       {
-        "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-        "link": "https://gcaptain.com/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade/",
-        "source": "gCaptain",
-        "keywords": [
-          "supply chain"
-        ],
-        "when": "2026-12-07 09:08",
-        "supply": true
-      },
-      {
-        "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-        "link": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+        "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+        "link": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
         "source": "gCaptain",
         "keywords": [
           "strait"
         ],
-        "when": "2026-12-06 22:41",
+        "when": "2026-12-08 13:20",
+        "supply": true
+      },
+      {
+        "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
+        "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+        "source": "gCaptain",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-08 13:17",
+        "supply": true
+      },
+      {
+        "title": "China Unveils Submarine-Hunting Helicopter to Bolster Carrier Defenses",
+        "link": "https://www.marinelink.com/news/china-unveils-submarinehunting-helicopter-544873",
+        "source": "MarineLink News",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-08 10:56",
+        "supply": true
+      },
+      {
+        "title": "Nakilat's LNG Carrier Suffers Damage in Arabian Gulf Incident",
+        "link": "https://www.marinelink.com/news/nakilats-lng-carrier-suffers-damage-544872",
+        "source": "MarineLink News",
+        "keywords": [
+          "lng carrier"
+        ],
+        "when": "2026-12-08 10:41",
+        "supply": true
+      },
+      {
+        "title": "LNG Carrier Burns in Strait of Hormuz",
+        "link": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "strait",
+          "lng carrier"
+        ],
+        "when": "2026-12-08 02:29",
+        "supply": true
+      },
+      {
+        "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+        "link": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+        "source": "gCaptain",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-07 22:27",
+        "supply": true
+      },
+      {
+        "title": "The Supply Chain Decisions Behind Retail Affordability",
+        "link": "https://maritime-executive.com/article/the-supply-chain-decisions-behind-retail-affordability",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "supply chain"
+        ],
+        "when": "2026-12-07 22:26",
+        "supply": true
+      },
+      {
+        "title": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+        "link": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+        "source": "Defense News",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-07 17:19",
+        "supply": true
+      },
+      {
+        "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+        "link": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+        "source": "gCaptain",
+        "keywords": [
+          "blockade",
+          "strait"
+        ],
+        "when": "2026-12-07 16:24",
         "supply": true
       },
       {
@@ -704,16 +776,6 @@
           "blockade"
         ],
         "when": "2026-12-06 20:57",
-        "supply": true
-      },
-      {
-        "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
-        "link": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
-        "source": "gCaptain",
-        "keywords": [
-          "strait"
-        ],
-        "when": "2026-12-05 20:44",
         "supply": true
       }
     ]
