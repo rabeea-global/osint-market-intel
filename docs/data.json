@@ -1,29 +1,28 @@
 {
-  "generated_utc": "2026-12-14T21:54:38Z",
+  "generated_utc": "2026-12-16T00:52:41Z",
   "assets": [
     {
       "name": "Copper",
       "ticker": "HG=F",
       "ok": true,
       "error": null,
-      "close": 5.303,
-      "rsi": 32.0,
-      "macd": -0.19672,
-      "macd_signal": -0.20891,
-      "macd_hist": 0.01219,
-      "tech_score": 0.041,
-      "macd_component": 0.442,
-      "rsi_component": -0.36,
+      "close": 5.313,
+      "rsi": 34.56,
+      "macd": -0.20162,
+      "macd_signal": -0.20832,
+      "macd_hist": 0.0067,
+      "tech_score": -0.033,
+      "macd_component": 0.243,
+      "rsi_component": -0.309,
       "verdict": "HOLD",
       "verdict_ar": "انتظار",
       "state": "NEUTRAL",
       "state_ar": "محايد — لا أفضلية واضحة",
-      "strength": 4,
-      "rationale": "MACD > signal; RSI 32.0; OSINT intel ▲ (watch)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 32.0؛ OSINT: ضغط صعودي (مراقبة)",
+      "strength": 3,
+      "rationale": "MACD > signal; RSI 34.56; OSINT intel ▲ (watch)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 34.56؛ OSINT: ضغط صعودي (مراقبة)",
       "series": {
         "dates": [
-          "2026-09-21",
           "2026-09-22",
           "2026-09-23",
           "2026-09-24",
@@ -82,10 +81,10 @@
           "2026-12-09",
           "2026-12-10",
           "2026-12-11",
-          "2026-12-14"
+          "2026-12-14",
+          "2026-12-15"
         ],
         "close": [
-          6.6865,
           6.7595,
           6.678,
           6.7185,
@@ -144,10 +143,10 @@
           5.5785,
           5.475,
           5.389,
-          5.303
+          5.235,
+          5.313
         ],
         "macd": [
-          0.01194,
           0.0274,
           0.0327,
           0.03972,
@@ -206,10 +205,10 @@
           -0.19759,
           -0.1918,
           -0.19194,
-          -0.19672
+          -0.20214,
+          -0.20162
         ],
         "signal": [
-          0.00859,
           0.01235,
           0.01642,
           0.02108,
@@ -268,10 +267,10 @@
           -0.22325,
           -0.21696,
           -0.21195,
-          -0.20891
+          -0.20999,
+          -0.20832
         ],
         "rsi": [
-          57.45,
           60.41,
           55.75,
           57.51,
@@ -330,34 +329,34 @@
           40.37,
           36.99,
           34.41,
-          32.0
+          30.33,
+          34.56
         ]
       },
-      "intel_pressure": 5.0
+      "intel_pressure": 8.0
     },
     {
       "name": "Natural Gas",
       "ticker": "NG=F",
       "ok": true,
       "error": null,
-      "close": 3.902,
-      "rsi": 65.66,
-      "macd": 0.19674,
-      "macd_signal": 0.15466,
-      "macd_hist": 0.04208,
-      "tech_score": 0.657,
+      "close": 3.87,
+      "rsi": 64.07,
+      "macd": 0.20034,
+      "macd_signal": 0.16427,
+      "macd_hist": 0.03608,
+      "tech_score": 0.641,
       "macd_component": 1.0,
-      "rsi_component": 0.313,
-      "verdict": "HOLD",
-      "verdict_ar": "انتظار",
-      "state": "OVERBOUGHT",
-      "state_ar": "تشبّع شرائي — انتظار تصحيح",
-      "strength": 66,
-      "rationale": "MACD > signal; RSI 65.66; OSINT intel ▲ (watch)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 65.66؛ OSINT: ضغط صعودي (مراقبة)",
+      "rsi_component": 0.281,
+      "verdict": "BUY",
+      "verdict_ar": "شراء",
+      "state": "BUY",
+      "state_ar": "شراء",
+      "strength": 79,
+      "rationale": "MACD > signal; RSI 64.07; OSINT intel ▲ aligns (+15 conviction)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 64.07؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
       "series": {
         "dates": [
-          "2026-09-21",
           "2026-09-22",
           "2026-09-23",
           "2026-09-24",
@@ -416,10 +415,10 @@
           "2026-12-09",
           "2026-12-10",
           "2026-12-11",
-          "2026-12-14"
+          "2026-12-14",
+          "2026-12-15"
         ],
         "close": [
-          2.836,
           2.965,
           3.023,
           3.297,
@@ -478,10 +477,10 @@
           3.648,
           3.974,
           3.971,
-          3.902
+          3.939,
+          3.87
         ],
         "macd": [
-          0.01254,
           0.01844,
           0.02748,
           0.0561,
@@ -540,10 +539,10 @@
           0.14121,
           0.16918,
           0.18892,
-          0.19674
+          0.19969,
+          0.20034
         ],
         "signal": [
-          0.01443,
           0.01523,
           0.01768,
           0.02536,
@@ -602,10 +601,10 @@
           0.12388,
           0.13294,
           0.14414,
-          0.15466
+          0.15525,
+          0.16427
         ],
         "rsi": [
-          47.97,
           57.84,
           61.38,
           72.96,
@@ -664,26 +663,77 @@
           61.38,
           68.94,
           68.8,
-          65.66
+          67.31,
+          64.07
         ]
       },
-      "intel_pressure": 5.0
+      "intel_pressure": 8.0
     }
   ],
   "osint": {
-    "alert_count": 5,
-    "supply_pressure": 5,
+    "alert_count": 8,
+    "supply_pressure": 8,
     "ai_enabled": false,
     "ai_pressure": {},
     "alerts": [
       {
-        "title": "Iran Blames Five Tanker Fires in Hormuz on Naval Mines",
-        "link": "https://www.marinelink.com/news/iran-blames-five-tanker-fires-hormuz-545052",
+        "title": "Most Gulf Stock Markets Subdued as Investors Remain Cautious",
+        "link": "https://www.marinelink.com/news/gulf-stock-markets-subdued-investors-545107",
         "source": "MarineLink News",
         "keywords": [
           "strait"
         ],
-        "when": "2026-12-14 19:20",
+        "when": "2026-12-15 19:51",
+        "supply": true
+      },
+      {
+        "title": "Qatar's LNG Exports Closely Linked to its Iran War Mediation Effort",
+        "link": "https://maritime-executive.com/article/qatari-lng-exports-whats-the-deal",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-15 17:57",
+        "supply": true
+      },
+      {
+        "title": "USS John Finn Returns to Japan After 11 Months",
+        "link": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
+        "source": "USNI News",
+        "keywords": [
+          "5th fleet"
+        ],
+        "when": "2026-12-15 17:20",
+        "supply": true
+      },
+      {
+        "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+        "link": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+        "source": "gCaptain",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-15 17:03",
+        "supply": true
+      },
+      {
+        "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
+        "link": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-15 02:10",
+        "supply": true
+      },
+      {
+        "title": "Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock",
+        "link": "https://maritime-executive.com/article/two-indian-seafarers-missing-after-iran-attacks-dhow-carrying-livestock",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-14 23:11",
         "supply": true
       },
       {
@@ -705,26 +755,6 @@
           "aircraft carrier"
         ],
         "when": "2026-12-14 16:59",
-        "supply": true
-      },
-      {
-        "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-        "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
-        "source": "gCaptain",
-        "keywords": [
-          "supply chain"
-        ],
-        "when": "2026-12-13 18:30",
-        "supply": true
-      },
-      {
-        "title": "PSA BDP Commits to Net-Zero by 2050 with Science-Based Targets",
-        "link": "https://maritime-executive.com/article/psa-bdp-commits-to-net-zero-by-2050-with-science-based-targets",
-        "source": "The Maritime Executive",
-        "keywords": [
-          "supply chain"
-        ],
-        "when": "2026-12-13 15:57",
         "supply": true
       }
     ]
