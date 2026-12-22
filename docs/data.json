@@ -1,29 +1,28 @@
 {
-  "generated_utc": "2026-12-21T12:31:23Z",
+  "generated_utc": "2026-12-22T12:21:34Z",
   "assets": [
     {
       "name": "Copper",
       "ticker": "HG=F",
       "ok": true,
       "error": null,
-      "close": 5.4905,
-      "rsi": 45.09,
-      "macd": -0.16401,
-      "macd_signal": -0.19455,
-      "macd_hist": 0.03054,
-      "tech_score": 0.451,
+      "close": 5.438,
+      "rsi": 42.7,
+      "macd": -0.1554,
+      "macd_signal": -0.18767,
+      "macd_hist": 0.03227,
+      "tech_score": 0.427,
       "macd_component": 1.0,
-      "rsi_component": -0.098,
+      "rsi_component": -0.146,
       "verdict": "BUY",
       "verdict_ar": "شراء",
       "state": "BUY",
       "state_ar": "شراء",
-      "strength": 55,
-      "rationale": "MACD > signal; RSI 45.09; OSINT intel ▲ aligns (+10 conviction)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 45.09؛ OSINT: ضغط صعودي يعزّز القرار (+10)",
+      "strength": 58,
+      "rationale": "MACD > signal; RSI 42.7; OSINT intel ▲ aligns (+15 conviction)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 42.7؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
       "series": {
         "dates": [
-          "2026-09-28",
           "2026-09-29",
           "2026-09-30",
           "2026-10-01",
@@ -82,10 +81,10 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "close": [
-          6.566,
           6.5435,
           6.559,
           6.482,
@@ -144,10 +143,10 @@
           5.2225,
           5.4115,
           5.383,
-          5.4905
+          5.416,
+          5.438
         ],
         "macd": [
-          0.0352,
           0.02646,
           0.02055,
           0.00954,
@@ -206,10 +205,10 @@
           -0.21039,
           -0.19546,
           -0.18381,
-          -0.16401
+          -0.16995,
+          -0.1554
         ],
         "signal": [
-          0.02814,
           0.0278,
           0.02635,
           0.02299,
@@ -268,10 +267,10 @@
           -0.20961,
           -0.20678,
           -0.20219,
-          -0.19455
+          -0.19574,
+          -0.18767
         ],
         "rsi": [
-          48.21,
           47.12,
           47.99,
           44.11,
@@ -330,34 +329,34 @@
           30.25,
           40.74,
           39.77,
-          45.09
+          41.51,
+          42.7
         ]
       },
-      "intel_pressure": 2.0
+      "intel_pressure": 4.0
     },
     {
       "name": "Natural Gas",
       "ticker": "NG=F",
       "ok": true,
       "error": null,
-      "close": 3.482,
-      "rsi": 48.32,
-      "macd": 0.12255,
-      "macd_signal": 0.15855,
-      "macd_hist": -0.036,
-      "tech_score": -0.517,
+      "close": 3.61,
+      "rsi": 52.72,
+      "macd": 0.11057,
+      "macd_signal": 0.14917,
+      "macd_hist": -0.0386,
+      "tech_score": -0.473,
       "macd_component": -1.0,
-      "rsi_component": -0.034,
+      "rsi_component": 0.054,
       "verdict": "SELL",
       "verdict_ar": "بيع",
       "state": "SELL",
       "state_ar": "بيع",
-      "strength": 52,
-      "rationale": "MACD < signal; RSI 48.32; ⚠ OSINT intel ▲ conflicts with SELL",
-      "rationale_ar": "MACD تحت خط الإشارة؛ RSI 48.32؛ ⚠ OSINT: ضغط صعودي يتعارض مع بيع",
+      "strength": 47,
+      "rationale": "MACD < signal; RSI 52.72; ⚠ OSINT intel ▲ conflicts with SELL",
+      "rationale_ar": "MACD تحت خط الإشارة؛ RSI 52.72؛ ⚠ OSINT: ضغط صعودي يتعارض مع بيع",
       "series": {
         "dates": [
-          "2026-09-28",
           "2026-09-29",
           "2026-09-30",
           "2026-10-01",
@@ -416,10 +415,10 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "close": [
-          3.0,
           3.011,
           3.026,
           2.967,
@@ -478,10 +477,10 @@
           3.897,
           3.607,
           3.571,
-          3.482
+          3.499,
+          3.61
         ],
         "macd": [
-          0.0637,
           0.05943,
           0.05661,
           0.04905,
@@ -540,10 +539,10 @@
           0.19961,
           0.17476,
           0.15043,
-          0.12255
+          0.12391,
+          0.11057
         ],
         "signal": [
-          0.03956,
           0.04353,
           0.04615,
           0.04673,
@@ -602,10 +601,10 @@
           0.1711,
           0.17183,
           0.16755,
-          0.15855
+          0.15882,
+          0.14917
         ],
         "rsi": [
-          52.58,
           53.09,
           53.83,
           50.48,
@@ -664,36 +663,58 @@
           64.45,
           52.66,
           51.4,
-          48.32
+          48.88,
+          52.72
         ]
       },
-      "intel_pressure": 2.0
+      "intel_pressure": 4.0
     }
   ],
   "osint": {
-    "alert_count": 2,
-    "supply_pressure": 2,
+    "alert_count": 4,
+    "supply_pressure": 4,
     "ai_enabled": false,
     "ai_pressure": {},
     "alerts": [
       {
-        "title": "Two Ships Catch Fire After Projectile Strikes in Strait of Hormuz",
-        "link": "https://www.marinelink.com/news/two-ships-catch-fire-projectile-strikes-545239",
-        "source": "MarineLink News",
+        "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+        "link": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
+        "source": "USNI News",
         "keywords": [
-          "strait"
+          "deployment",
+          "aircraft carrier"
         ],
-        "when": "2026-12-21 10:48",
+        "when": "2026-12-21 18:47",
         "supply": true
       },
       {
-        "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
-        "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+        "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+        "link": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+        "source": "USNI News",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-21 18:00",
+        "supply": true
+      },
+      {
+        "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
+        "link": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
         "source": "gCaptain",
         "keywords": [
           "strait"
         ],
-        "when": "2026-12-21 03:03",
+        "when": "2026-12-21 16:18",
+        "supply": true
+      },
+      {
+        "title": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
+        "link": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/",
+        "source": "gCaptain",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-21 13:33",
         "supply": true
       }
     ]
