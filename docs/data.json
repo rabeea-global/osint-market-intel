@@ -1,29 +1,28 @@
 {
-  "generated_utc": "2026-12-28T13:50:45Z",
+  "generated_utc": "2026-12-29T13:14:58Z",
   "assets": [
     {
       "name": "Copper",
       "ticker": "HG=F",
       "ok": true,
       "error": null,
-      "close": 5.4555,
-      "rsi": 44.36,
-      "macd": -0.11996,
-      "macd_signal": -0.16061,
-      "macd_hist": 0.04065,
-      "tech_score": 0.444,
+      "close": 5.452,
+      "rsi": 45.04,
+      "macd": -0.11247,
+      "macd_signal": -0.15175,
+      "macd_hist": 0.03928,
+      "tech_score": 0.45,
       "macd_component": 1.0,
-      "rsi_component": -0.113,
+      "rsi_component": -0.099,
       "verdict": "BUY",
       "verdict_ar": "شراء",
       "state": "BUY",
       "state_ar": "شراء",
-      "strength": 59,
-      "rationale": "MACD > signal; RSI 44.36; OSINT intel ▲ aligns (+15 conviction)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 44.36؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
+      "strength": 60,
+      "rationale": "MACD > signal; RSI 45.04; OSINT intel ▲ aligns (+15 conviction)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 45.04؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
       "series": {
         "dates": [
-          "2026-10-02",
           "2026-10-05",
           "2026-10-06",
           "2026-10-07",
@@ -82,10 +81,10 @@
           "2026-12-22",
           "2026-12-23",
           "2026-12-24",
-          "2026-12-28"
+          "2026-12-28",
+          "2026-12-29"
         ],
         "close": [
-          6.492,
           6.5855,
           6.5945,
           6.5965,
@@ -144,10 +143,10 @@
           5.3885,
           5.411,
           5.455,
-          5.4555
+          5.395,
+          5.452
         ],
         "macd": [
-          0.00258,
           0.00373,
           0.00531,
           0.00664,
@@ -206,10 +205,10 @@
           -0.15934,
           -0.14742,
           -0.1329,
-          -0.11996
+          -0.12479,
+          -0.11247
         ],
         "signal": [
-          0.02015,
           0.01687,
           0.01456,
           0.01297,
@@ -268,10 +267,10 @@
           -0.18844,
           -0.18024,
           -0.17077,
-          -0.16061
+          -0.16157,
+          -0.15175
         ],
         "rsi": [
-          46.1,
           51.6,
           52.11,
           52.23,
@@ -330,34 +329,34 @@
           40.48,
           41.77,
           44.33,
-          44.36
+          41.64,
+          45.04
         ]
       },
-      "intel_pressure": 3.0
+      "intel_pressure": 8.0
     },
     {
       "name": "Natural Gas",
       "ticker": "NG=F",
       "ok": true,
       "error": null,
-      "close": 2.901,
-      "rsi": 32.84,
-      "macd": 0.00851,
-      "macd_signal": 0.10071,
-      "macd_hist": -0.0922,
-      "tech_score": -0.672,
+      "close": 2.757,
+      "rsi": 30.16,
+      "macd": -0.04576,
+      "macd_signal": 0.07252,
+      "macd_hist": -0.11828,
+      "tech_score": -0.698,
       "macd_component": -1.0,
-      "rsi_component": -0.343,
+      "rsi_component": -0.397,
       "verdict": "HOLD",
       "verdict_ar": "انتظار",
       "state": "OVERSOLD",
       "state_ar": "تشبّع بيعي — انتظار ارتداد",
-      "strength": 67,
-      "rationale": "MACD < signal; RSI 32.84; OSINT intel ▲ (watch)",
-      "rationale_ar": "MACD تحت خط الإشارة؛ RSI 32.84؛ OSINT: ضغط صعودي (مراقبة)",
+      "strength": 70,
+      "rationale": "MACD < signal; RSI 30.16; OSINT intel ▲ (watch)",
+      "rationale_ar": "MACD تحت خط الإشارة؛ RSI 30.16؛ OSINT: ضغط صعودي (مراقبة)",
       "series": {
         "dates": [
-          "2026-10-02",
           "2026-10-05",
           "2026-10-06",
           "2026-10-07",
@@ -416,10 +415,10 @@
           "2026-12-22",
           "2026-12-23",
           "2026-12-24",
-          "2026-12-28"
+          "2026-12-28",
+          "2026-12-29"
         ],
         "close": [
-          3.035,
           3.066,
           3.114,
           3.203,
@@ -478,10 +477,10 @@
           3.579,
           3.543,
           3.444,
-          2.901
+          2.987,
+          2.757
         ],
         "macd": [
-          0.04835,
           0.04942,
           0.05353,
           0.06323,
@@ -540,10 +539,10 @@
           0.1081,
           0.09161,
           0.06975,
-          0.00851
+          0.01537,
+          -0.04576
         ],
         "signal": [
-          0.04751,
           0.0479,
           0.04902,
           0.05186,
@@ -602,10 +601,10 @@
           0.14868,
           0.13727,
           0.12376,
-          0.10071
+          0.10209,
+          0.07252
         ],
         "rsi": [
-          54.92,
           56.46,
           58.8,
           62.79,
@@ -664,26 +663,77 @@
           51.72,
           50.37,
           46.76,
-          32.84
+          34.46,
+          30.16
         ]
       },
-      "intel_pressure": 3.0
+      "intel_pressure": 8.0
     }
   ],
   "osint": {
-    "alert_count": 3,
-    "supply_pressure": 3,
+    "alert_count": 8,
+    "supply_pressure": 8,
     "ai_enabled": false,
     "ai_pressure": {},
     "alerts": [
       {
-        "title": "Tanker Struck off Oman, All Crew Reported Safe",
-        "link": "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360",
+        "title": "Two Tankers Hit in Strait of Hormuz, One Crew Member Injured",
+        "link": "https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379",
         "source": "MarineLink News",
         "keywords": [
           "strait"
         ],
-        "when": "2026-12-28 09:59",
+        "when": "2026-12-29 09:57",
+        "supply": true
+      },
+      {
+        "title": "Oil Climbs as Fresh Tanker Attacks Fuel Supply Fears",
+        "link": "https://www.marinelink.com/news/oil-climbs-fresh-tanker-attacks-fuel-545378",
+        "source": "MarineLink News",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-29 09:38",
+        "supply": true
+      },
+      {
+        "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+        "link": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+        "source": "gCaptain",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-28 23:51",
+        "supply": true
+      },
+      {
+        "title": "Japan Targets Orders for Four LNG Carriers This Year After Seven Years",
+        "link": "https://maritime-executive.com/article/japan-targets-orders-for-four-lng-carriers-this-year-after-seven-years",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "lng carrier"
+        ],
+        "when": "2026-12-28 23:37",
+        "supply": true
+      },
+      {
+        "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+        "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+        "source": "USNI News",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-28 18:58",
+        "supply": true
+      },
+      {
+        "title": "Iran Says No Talks With Washington Until Naval Blockade Ends",
+        "link": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+        "source": "gCaptain",
+        "keywords": [
+          "blockade"
+        ],
+        "when": "2026-12-28 15:23",
         "supply": true
       },
       {
