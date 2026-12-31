@@ -1,29 +1,28 @@
 {
-  "generated_utc": "2026-12-30T12:29:07Z",
+  "generated_utc": "2026-12-31T12:50:24Z",
   "assets": [
     {
       "name": "Copper",
       "ticker": "HG=F",
       "ok": true,
       "error": null,
-      "close": 5.5055,
-      "rsi": 48.43,
-      "macd": -0.10183,
-      "macd_signal": -0.14272,
-      "macd_hist": 0.04089,
-      "tech_score": 0.484,
+      "close": 5.967,
+      "rsi": 65.7,
+      "macd": -0.05538,
+      "macd_signal": -0.12618,
+      "macd_hist": 0.0708,
+      "tech_score": 0.657,
       "macd_component": 1.0,
-      "rsi_component": -0.031,
-      "verdict": "BUY",
-      "verdict_ar": "شراء",
-      "state": "BUY",
-      "state_ar": "شراء",
-      "strength": 63,
-      "rationale": "MACD > signal; RSI 48.43; OSINT intel ▲ aligns (+15 conviction)",
-      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 48.43؛ OSINT: ضغط صعودي يعزّز القرار (+15)",
+      "rsi_component": 0.314,
+      "verdict": "HOLD",
+      "verdict_ar": "انتظار",
+      "state": "OVERBOUGHT",
+      "state_ar": "تشبّع شرائي — انتظار تصحيح",
+      "strength": 66,
+      "rationale": "MACD > signal; RSI 65.7; OSINT intel ▲ (watch)",
+      "rationale_ar": "MACD فوق خط الإشارة؛ RSI 65.7؛ OSINT: ضغط صعودي (مراقبة)",
       "series": {
         "dates": [
-          "2026-10-06",
           "2026-10-07",
           "2026-10-08",
           "2026-10-09",
@@ -82,10 +81,10 @@
           "2026-12-24",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "close": [
-          6.5945,
           6.5965,
           6.519,
           6.6425,
@@ -144,10 +143,10 @@
           5.455,
           5.395,
           5.378,
-          5.5055
+          5.4325,
+          5.967
         ],
         "macd": [
-          0.00484,
           0.00621,
           0.00103,
           0.00681,
@@ -206,10 +205,10 @@
           -0.1329,
           -0.1248,
           -0.11838,
-          -0.10183
+          -0.10765,
+          -0.05538
         ],
         "signal": [
-          0.01387,
           0.01234,
           0.01008,
           0.00942,
@@ -268,10 +267,10 @@
           -0.17078,
           -0.16158,
           -0.15294,
-          -0.14272
+          -0.14388,
+          -0.12618
         ],
         "rsi": [
-          51.25,
           51.37,
           46.5,
           53.99,
@@ -330,34 +329,34 @@
           44.31,
           41.63,
           40.88,
-          48.43
+          44.36,
+          65.7
         ]
       },
-      "intel_pressure": 10.0
+      "intel_pressure": 6.0
     },
     {
       "name": "Natural Gas",
       "ticker": "NG=F",
       "ok": true,
       "error": null,
-      "close": 2.756,
-      "rsi": 31.57,
-      "macd": -0.07332,
-      "macd_signal": 0.04747,
-      "macd_hist": -0.12079,
-      "tech_score": -0.684,
+      "close": 2.715,
+      "rsi": 30.87,
+      "macd": -0.11802,
+      "macd_signal": 0.01427,
+      "macd_hist": -0.13229,
+      "tech_score": -0.691,
       "macd_component": -1.0,
-      "rsi_component": -0.369,
+      "rsi_component": -0.383,
       "verdict": "HOLD",
       "verdict_ar": "انتظار",
       "state": "OVERSOLD",
       "state_ar": "تشبّع بيعي — انتظار ارتداد",
-      "strength": 68,
-      "rationale": "MACD < signal; RSI 31.57; OSINT intel ▲ (watch)",
-      "rationale_ar": "MACD تحت خط الإشارة؛ RSI 31.57؛ OSINT: ضغط صعودي (مراقبة)",
+      "strength": 69,
+      "rationale": "MACD < signal; RSI 30.87; OSINT intel ▲ (watch)",
+      "rationale_ar": "MACD تحت خط الإشارة؛ RSI 30.87؛ OSINT: ضغط صعودي (مراقبة)",
       "series": {
         "dates": [
-          "2026-10-06",
           "2026-10-07",
           "2026-10-08",
           "2026-10-09",
@@ -416,10 +415,10 @@
           "2026-12-24",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "close": [
-          3.114,
           3.203,
           3.168,
           3.22,
@@ -478,10 +477,10 @@
           3.444,
           2.987,
           3.08,
-          2.756
+          2.748,
+          2.715
         ],
         "macd": [
-          0.05306,
           0.0628,
           0.06693,
           0.07354,
@@ -540,10 +539,10 @@
           0.06974,
           0.01536,
           -0.02,
-          -0.07332
+          -0.07396,
+          -0.11802
         ],
         "signal": [
-          0.04834,
           0.05124,
           0.05437,
           0.05821,
@@ -602,10 +601,10 @@
           0.12376,
           0.10208,
           0.07766,
-          0.04747
+          0.04734,
+          0.01427
         ],
         "rsi": [
-          58.07,
           62.15,
           59.69,
           62.09,
@@ -664,27 +663,47 @@
           46.75,
           34.46,
           38.03,
-          31.57
+          31.44,
+          30.87
         ]
       },
-      "intel_pressure": 10.0
+      "intel_pressure": 6.0
     }
   ],
   "osint": {
-    "alert_count": 10,
-    "supply_pressure": 10,
+    "alert_count": 6,
+    "supply_pressure": 6,
     "ai_enabled": false,
     "ai_pressure": {},
     "alerts": [
       {
-        "title": "South Korea to Expand Naval Presence Near Hormuz Despite Iran’s Objections",
-        "link": "https://www.marinelink.com/news/south-korea-expand-naval-presence-near-545400",
+        "title": "Seven Tankers Catch Fire After Striking Mines in Hormuz, Iran Reports",
+        "link": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423",
         "source": "MarineLink News",
         "keywords": [
-          "deployment",
           "strait"
         ],
-        "when": "2026-12-30 09:54",
+        "when": "2026-12-31 10:06",
+        "supply": true
+      },
+      {
+        "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait",
+        "link": "https://maritime-executive.com/article/taiwan-recovers-chinese-surveillance-drone-on-an-island-in-taiwan-strait",
+        "source": "The Maritime Executive",
+        "keywords": [
+          "strait"
+        ],
+        "when": "2026-12-31 01:10",
+        "supply": true
+      },
+      {
+        "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+        "link": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
+        "source": "USNI News",
+        "keywords": [
+          "aircraft carrier"
+        ],
+        "when": "2026-12-30 22:42",
         "supply": true
       },
       {
@@ -708,26 +727,6 @@
         "supply": true
       },
       {
-        "title": "LNG Tankers Turn Away From Florida Straits After Strikes on Cuba",
-        "link": "https://www.marinelink.com/news/lng-tankers-turn-away-florida-straits-545396",
-        "source": "MarineLink News",
-        "keywords": [
-          "strait"
-        ],
-        "when": "2026-12-29 20:05",
-        "supply": true
-      },
-      {
-        "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
-        "link": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
-        "source": "gCaptain",
-        "keywords": [
-          "lng carrier"
-        ],
-        "when": "2026-12-29 16:08",
-        "supply": true
-      },
-      {
         "title": "Top 2026 USNI News Stories",
         "link": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
         "source": "USNI News",
@@ -736,46 +735,6 @@
           "blockade"
         ],
         "when": "2026-12-29 16:07",
-        "supply": true
-      },
-      {
-        "title": "Oil Prices Remain Steady Despite Renewed Hormuz Tanker Attacks",
-        "link": "https://www.marinelink.com/news/oil-prices-remain-steady-despite-renewed-545391",
-        "source": "MarineLink News",
-        "keywords": [
-          "strait"
-        ],
-        "when": "2026-12-29 15:42",
-        "supply": true
-      },
-      {
-        "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-        "link": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-        "source": "gCaptain",
-        "keywords": [
-          "strait"
-        ],
-        "when": "2026-12-28 23:51",
-        "supply": true
-      },
-      {
-        "title": "Japan Targets Orders for Four LNG Carriers This Year After Seven Years",
-        "link": "https://maritime-executive.com/article/japan-targets-orders-for-four-lng-carriers-this-year-after-seven-years",
-        "source": "The Maritime Executive",
-        "keywords": [
-          "lng carrier"
-        ],
-        "when": "2026-12-28 23:37",
-        "supply": true
-      },
-      {
-        "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
-        "link": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
-        "source": "USNI News",
-        "keywords": [
-          "aircraft carrier"
-        ],
-        "when": "2026-12-28 18:58",
         "supply": true
       }
     ]
